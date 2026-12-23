@@ -1,7 +1,5 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="Logos/EurArc/eurarc-logo-white.svg">
-  <source media="(prefers-color-scheme: light)" srcset="Logos/EurArc/eurarc-logo-petrol.svg">
-  <img src="Logos/EurArc/eurarc-logo-petrol.svg" alt="EurArc" width="360">
+  <img src="Logos/EurArc/eurarc-logo-white-on-petrol.svg" alt="EurArc" width="360">
 </picture>
  
 # EurArc guidelines and general information
