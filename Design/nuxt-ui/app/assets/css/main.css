@@ -1,0 +1,211 @@
+/* EurArc theme for Nuxt 4 and Nuxt UI 4. Every product uses it unchanged. */
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+/* Fonts come from npm packages and are always self-hosted. */
+@import "@fontsource-variable/inter/wght.css";
+@import "@fontsource/ibm-plex-mono/400.css";
+@import "@fontsource/ibm-plex-mono/500.css";
+
+@theme {
+  --font-sans: "Inter Variable", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  /* The smallest text size is 13px, not 12px. */
+  --text-xs: 0.8125rem;
+  --text-xs--line-height: 1.385;
+}
+
+@theme static {
+  /* Brand colour, 900 is the logo petrol #0B3B40 */
+  --color-petrol-50: #f1f8f9;
+  --color-petrol-100: #e1f0f2;
+  --color-petrol-200: #c6e2e5;
+  --color-petrol-300: #a4cfd4;
+  --color-petrol-400: #7cb5bb;
+  --color-petrol-500: #51969d;
+  --color-petrol-600: #327981;
+  --color-petrol-700: #20636a;
+  --color-petrol-800: #154e54;
+  --color-petrol-900: #0b3b40;
+  --color-petrol-950: #05272a;
+
+  /* Neutral, with a hint of petrol */
+  --color-basalt-50: #f8f9fa;
+  --color-basalt-100: #f0f3f3;
+  --color-basalt-200: #e0e5e5;
+  --color-basalt-300: #cad1d1;
+  --color-basalt-400: #949d9e;
+  --color-basalt-500: #677374;
+  --color-basalt-600: #4d5859;
+  --color-basalt-700: #394344;
+  --color-basalt-800: #212929;
+  --color-basalt-900: #141b1c;
+  --color-basalt-950: #0b1112;
+
+  /* Success */
+  --color-moss-50: #effaf2;
+  --color-moss-100: #dbf4e3;
+  --color-moss-200: #bae8c8;
+  --color-moss-300: #95daac;
+  --color-moss-400: #6ec48e;
+  --color-moss-500: #49a46e;
+  --color-moss-600: #318454;
+  --color-moss-700: #216740;
+  --color-moss-800: #1d5133;
+  --color-moss-900: #183e27;
+  --color-moss-950: #0e2517;
+
+  /* Warning */
+  --color-ochre-50: #fff7ee;
+  --color-ochre-100: #ffedd8;
+  --color-ochre-200: #ffdbaf;
+  --color-ochre-300: #fac481;
+  --color-ochre-400: #eeac53;
+  --color-ochre-500: #d18f2b;
+  --color-ochre-600: #a97015;
+  --color-ochre-700: #83560d;
+  --color-ochre-800: #65420e;
+  --color-ochre-900: #4f340d;
+  --color-ochre-950: #2f1e06;
+
+  /* Error */
+  --color-brick-50: #fef4f3;
+  --color-brick-100: #fde7e4;
+  --color-brick-200: #facfca;
+  --color-brick-300: #f5ada7;
+  --color-brick-400: #ea857e;
+  --color-brick-500: #d95752;
+  --color-brick-600: #c33d3c;
+  --color-brick-700: #a52e2e;
+  --color-brick-800: #812625;
+  --color-brick-900: #65201e;
+  --color-brick-950: #38100f;
+
+  /* Info */
+  --color-azure-50: #f1f8fd;
+  --color-azure-100: #e1effb;
+  --color-azure-200: #c3dff7;
+  --color-azure-300: #9ecaef;
+  --color-azure-400: #75b0e1;
+  --color-azure-500: #4791cb;
+  --color-azure-600: #2976ae;
+  --color-azure-700: #1d5e8d;
+  --color-azure-800: #1a4a6e;
+  --color-azure-900: #153a56;
+  --color-azure-950: #0a2133;
+}
+
+@theme inline {
+  --color-control: var(--ea-border-control);
+  --color-ground: var(--ea-ground);
+}
+
+:root,
+.light {
+  --ui-radius: 0.125rem;
+  --ui-header-height: 3.5rem;
+  --ui-text-dimmed: #626e6f;
+  --ui-text-muted: var(--color-basalt-600);
+  --ui-text-toned: var(--color-basalt-700);
+  --ui-text: var(--color-basalt-800);
+  --ui-text-highlighted: var(--color-basalt-950);
+  --ui-text-inverted: white;
+  --ui-bg: white;
+  --ui-bg-muted: var(--color-basalt-50);
+  --ui-bg-elevated: var(--color-basalt-100);
+  --ui-bg-accented: var(--color-basalt-200);
+  --ui-bg-inverted: var(--color-basalt-900);
+  --ui-border: var(--color-basalt-200);
+  --ui-border-muted: var(--color-basalt-100);
+  --ui-border-accented: var(--color-basalt-300);
+  --ui-border-inverted: var(--color-basalt-900);
+  --ea-border-control: #7f898a;
+  --ui-primary: var(--color-petrol-900);
+  --ea-primary-hover: var(--color-petrol-800);
+  --ui-success: var(--color-moss-700);
+  --ui-warning: var(--color-ochre-700);
+  --ui-error: var(--color-brick-700);
+  --ui-info: var(--color-azure-700);
+  --ea-ground: var(--color-basalt-50);
+  --ea-link: var(--color-petrol-700);
+  --ea-logo: var(--color-petrol-900);
+}
+
+.dark {
+  --ui-text-dimmed: #8a9495;
+  --ui-text-muted: #a3acac;
+  --ui-text-toned: var(--color-basalt-300);
+  --ui-text: var(--color-basalt-200);
+  --ui-text-highlighted: white;
+  --ui-text-inverted: var(--color-basalt-950);
+  --ui-bg: var(--color-basalt-900);
+  --ui-bg-muted: #192122;
+  --ui-bg-elevated: var(--color-basalt-800);
+  --ui-bg-accented: var(--color-basalt-700);
+  --ui-bg-inverted: white;
+  --ui-border: #2a3334;
+  --ui-border-muted: var(--color-basalt-800);
+  --ui-border-accented: var(--color-basalt-700);
+  --ui-border-inverted: white;
+  --ea-border-control: #6b7677;
+  --ui-primary: var(--color-petrol-300);
+  --ea-primary-hover: var(--color-petrol-200);
+  --ui-success: var(--color-moss-300);
+  --ui-warning: var(--color-ochre-300);
+  --ui-error: var(--color-brick-400);
+  --ui-info: var(--color-azure-300);
+  --ea-ground: var(--color-basalt-950);
+  --ea-link: var(--color-petrol-300);
+  --ea-logo: white;
+}
+
+/* Neutral sidebar: put class "ea-sidebar" on UDashboardSidebar. */
+.ea-sidebar {
+  background: var(--ea-ground);
+}
+.ea-sidebar [data-slot="link"][data-active] {
+  color: var(--ui-text-highlighted);
+  font-weight: 600;
+}
+.ea-sidebar [data-slot="link"][data-active]::before {
+  background: var(--ui-bg-accented);
+}
+
+/* Sub-entries: give the UNavigationMenu item "children" and no "to", so that the whole
+   row opens and closes them. Set "defaultOpen" on the parent of the current page and
+   :unmount-on-hide="false" on the menu, so that a closed parent can be marked as current.
+   In the collapsed sidebar, "popover" shows the sub-entries in a menu beside the icon.
+   Set "active" on the parent there if one of its sub-entries is the current page. */
+.ea-sidebar [data-slot="childList"] {
+  border-color: var(--ui-border-accented);
+  padding-block: 0.125rem;
+}
+.ea-sidebar [data-slot="linkTrailingIcon"] {
+  width: 1rem;
+  height: 1rem;
+}
+.ea-sidebar [data-state="closed"]:has(> [data-slot="content"] [data-active]) > [data-slot="link"] {
+  color: var(--ui-text-highlighted);
+  font-weight: 600;
+}
+.ea-sidebar [data-state="closed"]:has(> [data-slot="content"] [data-active]) > [data-slot="link"] [data-slot="linkLeadingIcon"] {
+  color: var(--ui-primary);
+}
+.ea-sidebar [data-state="closed"]:has(> [data-slot="content"] [data-active]) > [data-slot="link"]::before {
+  background: var(--ui-bg-accented);
+}
+
+/* Clearly visible keyboard focus. Nuxt UI's default ring has only 25% opacity. */
+:focus-visible,
+[data-slot="link"]:focus-visible::before,
+[data-slot="childLink"]:focus-visible::before {
+  outline-color: var(--ea-link);
+}
+
+@layer base {
+  body {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    font-variant-numeric: tabular-nums;
+  }
+}
